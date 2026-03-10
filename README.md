@@ -25,7 +25,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: https://github.com/BahaaMedhat1/News-homepage
-- Live Site URL: https://bahaaMedhat1.github.io/news-homepage
+- Live Site URL: https://bahaamedhat1.github.io/News-homepage/
 
 ---
 
