@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News HomePage</title>
+    <!-- Page Icon -->
+    <link rel="icon" href="assets/images/favicon-32x32.png" />
+    <!-- File Style -->
+    <link href="style.css" rel="stylesheet" />
+    <!-- Script File -->
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="navbar">
+          <div class="page-log">
+            <img
+              src="assets/images/logo.svg"
+              class="logo"
+              alt="news page logo"
+            />
+          </div>
+
+          <button class="menu-btn" aria-label="open menu">
+            <img src="assets/images/icon-menu.svg" alt="" />
+          </button>
+          <nav class="nav">
+            <button class="menu-close-btn" aria-label="close menu">
+              <img src="assets/images/icon-menu-close.svg" alt="" />
+            </button>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">New</a></li>
+              <li><a href="#">Popular</a></li>
+              <li><a href="#">Trending</a></li>
+              <li><a href="#">Categories</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="header-content">
+          <div class="current-news">
+            <picture>
+              <source
+                media="(max-width: 600px)"
+                srcset="assets/images/image-web-3-mobile.jpg"
+              />
+              <img
+                src="assets/images/image-web-3-desktop.jpg"
+                alt="web-3 news image"
+              />
+            </picture>
+
+            <div class="current-news-content">
+              <h1>The Bright Future of Web 3.0?</h1>
+              <div>
+                <p>
+                  We dive into the next evolution of the web that claims to put
+                  the power of the platforms back into the hands of the people.
+                  But is it really fulfilling its promise?
+                </p>
+                <a href="#" class="btn">READ MORE</a>
+              </div>
+            </div>
+          </div>
+          <div class="news">
+            <h2>New</h2>
+            <article>
+              <h3>
+                <a href="#">Hydrogen VS Electric Cars</a>
+              </h3>
+              <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+            </article>
+            <hr />
+            <article>
+              <h3>
+                <a href="#">The Downsides of AI Artistry</a>
+              </h3>
+              <p>
+                What are the possible adverse effects of on-demand AI image
+                generation?
+              </p>
+            </article>
+            <hr />
+            <article>
+              <h3>
+                <a href="#">Is VC Funding Drying Up?</a>
+              </h3>
+              <p>
+                Private funding by VC firms is down 50% YOY. We take a look at
+                what that means.
+              </p>
+            </article>
+          </div>
+        </div>
+      </header>
+      <main>
+        <section class="top-news">
+          <article>
+            <img
+              src="assets/images/image-retro-pcs.jpg"
+              alt="reviving Retro PCs image"
+            />
+            <div>
+              <h3>01</h3>
+              <h4>Reviving Retro PCs</h4>
+              <p>What happens when old PCs are given modern upgrades?</p>
+            </div>
+          </article>
+          <article>
+            <img
+              src="assets/images/image-top-laptops.jpg"
+              alt="top ten laptops image"
+            />
+            <div>
+              <h3>02</h3>
+              <h4>Top 10 Laptops of 2022</h4>
+              <p>Our best picks for various needs and budgets.</p>
+            </div>
+          </article>
+          <article>
+            <img
+              src="assets/images/image-gaming-growth.jpg"
+              alt="gaming-growth news image"
+            />
+            <div>
+              <h3>03</h3>
+              <h4>The Growth of Gaming</h4>
+              <p>How the pandemic has sparked fresh opportunities.</p>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
